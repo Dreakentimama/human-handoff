@@ -1,0 +1,6 @@
+[
+ {"pattern": "hurt|injur|unsafe|emergency", "reason": "safety", "priority": 1},
+ {"pattern": "refund|charged|payment", "reason": "money", "priority": 2},
+ {"pattern": "lawyer|legal|complain", "reason": "complaint", "priority": 2},
+ {"pattern": "human|person|manager", "reason": "asked for a person", "priority": 3}
+]

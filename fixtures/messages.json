@@ -1,0 +1,6 @@
+[
+ {"id": 1, "text": "What time do you open?"},
+ {"id": 2, "text": "I was charged twice and want a refund."},
+ {"id": 3, "text": "The product broke and my child got hurt."},
+ {"id": 4, "text": "That still does not answer my question.", "failed_tries": 2}
+]
